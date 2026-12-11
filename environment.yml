@@ -5,6 +5,7 @@ dependencies:
 - python=3.10
 - nodejs
 - pip
+- click
 - pip:
   - jupyterlab
   - distributed
