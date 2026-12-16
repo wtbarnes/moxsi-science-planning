@@ -11,6 +11,7 @@ output/
 *.pdf
 *.jpg
 *.nc
+*.csv
 calibration/tables/
 science-meetings/
 
